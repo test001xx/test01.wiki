@@ -1,0 +1,4 @@
+web3
+ethereumjs-util
+ethereumjs-tx
+crypto-js
